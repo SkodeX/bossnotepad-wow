@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Boss Notepad
+## Notes: Short boss notes for the Barrow Deeps, one tab per boss, plus your own notes. Only shows text, never acts for you.
+## Author: Gerrit
+## Version: 0.1.0
+## SavedVariables: BossNotepadDB
+## IconTexture: Interface\Icons\INV_Misc_Note_01
+## AddonCompartmentFunc: BossNotepad_OnAddonCompartmentClick
+
+Notes.lua
+UI.lua
